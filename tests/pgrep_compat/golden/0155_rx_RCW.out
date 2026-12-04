@@ -1,0 +1,136 @@
+sjis_crlf.txt:1: Hello World hello world
+sjis_crlf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+sjis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_crlf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+sjis_crlf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+sjis_crlf.txt:7: 
+sjis_crlf.txt:8: tab	here and  two  spaces
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_crlf.txt:10: path\to\file.txt and C:\dir
+sjis_lf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+sjis_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_lf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+sjis_lf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+sjis_lf.txt:7: 
+sjis_lf.txt:9: if (x == 1) { return foo(bar); }
+sjis_lf.txt:10: path\to\file.txt and C:\dir
+sjis_cr.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+sjis_cr.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_cr.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+sjis_cr.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+sjis_cr.txt:7: 
+sjis_cr.txt:9: if (x == 1) { return foo(bar); }
+sjis_cr.txt:10: path\to\file.txt and C:\dir
+euc_crlf.txt:1: Hello World hello world
+euc_crlf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+euc_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+euc_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+euc_crlf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+euc_crlf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+euc_crlf.txt:7: 
+euc_crlf.txt:8: tab	here and  two  spaces
+euc_crlf.txt:9: if (x == 1) { return foo(bar); }
+euc_crlf.txt:10: path\to\file.txt and C:\dir
+jis_crlf.txt:1: Hello World hello world
+jis_crlf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+jis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+jis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+jis_crlf.txt:5: ”¼Šp????‚Æ????
+jis_crlf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+jis_crlf.txt:7: 
+jis_crlf.txt:8: tab	here and  two  spaces
+jis_crlf.txt:9: if (x == 1) { return foo(bar); }
+jis_crlf.txt:10: path\to\file.txt and C:\dir
+utf8_crlf.txt:1: Hello World hello world
+utf8_crlf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+utf8_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf8_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8_crlf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+utf8_crlf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+utf8_crlf.txt:7: 
+utf8_crlf.txt:8: tab	here and  two  spaces
+utf8_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8_crlf.txt:10: path\to\file.txt and C:\dir
+utf8bom_lf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+utf8bom_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8bom_lf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+utf8bom_lf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+utf8bom_lf.txt:7: 
+utf8bom_lf.txt:9: if (x == 1) { return foo(bar); }
+utf8bom_lf.txt:10: path\to\file.txt and C:\dir
+utf16le_crlf.txt:1: Hello World hello world
+utf16le_crlf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+utf16le_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf16le_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16le_crlf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+utf16le_crlf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+utf16le_crlf.txt:7: 
+utf16le_crlf.txt:8: tab	here and  two  spaces
+utf16le_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf16le_crlf.txt:10: path\to\file.txt and C:\dir
+utf16be_lf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+utf16be_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16be_lf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+utf16be_lf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+utf16be_lf.txt:7: 
+utf16be_lf.txt:9: if (x == 1) { return foo(bar); }
+utf16be_lf.txt:10: path\to\file.txt and C:\dir
+utf7_crlf.txt:1: Hello World hello world
+utf7_crlf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+utf7_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf7_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf7_crlf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+utf7_crlf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+utf7_crlf.txt:7: 
+utf7_crlf.txt:8: tab	here and  two  spaces
+utf7_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf7_crlf.txt:10: path\to\file.txt and C:\dir
+sjis_crlf.txt:1: Hello World hello world
+sjis_crlf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+sjis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_crlf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+sjis_crlf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+sjis_crlf.txt:7: 
+sjis_crlf.txt:8: tab	here and  two  spaces
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_crlf.txt:10: path\to\file.txt and C:\dir
+utf8_lf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+utf8_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8_lf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+utf8_lf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+utf8_lf.txt:7: 
+utf8_lf.txt:9: if (x == 1) { return foo(bar); }
+utf8_lf.txt:10: path\to\file.txt and C:\dir
+utf16le_cr.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+utf16le_cr.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16le_cr.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+utf16le_cr.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+utf16le_cr.txt:7: 
+utf16le_cr.txt:9: if (x == 1) { return foo(bar); }
+utf16le_cr.txt:10: path\to\file.txt and C:\dir
+euc_lf.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+euc_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+euc_lf.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+euc_lf.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+euc_lf.txt:7: 
+euc_lf.txt:9: if (x == 1) { return foo(bar); }
+euc_lf.txt:10: path\to\file.txt and C:\dir
+mixed_case.txt:1: Alpha alpha ALPHA aLpHa
+mixed_case.txt:2: Beta BETA beta
+trailing_newline.txt:1: Hello World hello world
+trailing_newline.txt:2: ƒeƒXƒg•¶Žš—ñ‚Æ‚Ð‚ç‚ª‚È‚ÆƒJƒ^ƒJƒi
+trailing_newline.txt:3: abc123 ABC_def foo_bar Foo_Bar
+trailing_newline.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+trailing_newline.txt:5: ”¼Šp¶À¶Å‚Æ¶ÞÎß
+trailing_newline.txt:6: Š¿Žš‚©‚ÈŒð‚¶‚è•¶ “ú–{Œê‚ÌƒeƒLƒXƒg
+trailing_newline.txt:7: 
+trailing_newline.txt:8: tab	here and  two  spaces
+trailing_newline.txt:9: if (x == 1) { return foo(bar); }
+trailing_newline.txt:10: path\to\file.txt and C:\dir
+trailing_newline.txt:11: last line without newline
+only_newlines.txt:1: 
+only_newlines.txt:2: 
+only_newlines.txt:3: 
+long_line.txt:1: abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc NEEDLE xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz 

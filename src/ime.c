@@ -669,7 +669,11 @@ static DWORD WINAPI FindDriver(LPVOID p)
     Slot_Log("finddriver: next button=%p owner=%p", btn, owner);
     if (owner) log_statusbar(owner);
     if (btn) {
+        char ft[128] = "";
+        if (GetEnvironmentVariableA("SLOT_FIND_TEXT", ft, sizeof ft)) SendMessageA(edit, WM_SETTEXT, 0, (LPARAM)ft);   /* ASCII search text for timing */
+        DWORD t0 = GetTickCount();
         SendMessageW(btn, BM_CLICK, 0, 0);
+        Slot_Log("finddriver: find next took %lu ms", GetTickCount() - t0);
         Sleep(1200);
         Slot_Log("finddriver: after find next:");
         if (owner) log_statusbar(owner);

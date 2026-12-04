@@ -1,0 +1,14 @@
+sjis_crlf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+sjis_lf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+sjis_cr.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+euc_crlf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+utf8_crlf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+utf8bom_lf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+utf16le_crlf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+utf16be_lf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+utf7_crlf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+sjis_crlf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+utf8_lf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+utf16le_cr.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+euc_lf.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ
+trailing_newline.txt:5: îºäp∂¿∂≈Ç∆∂ﬁŒﬂ

@@ -1,0 +1,3 @@
+skipme\ignored.txt:1: hello in an ignored dir
+sub\nested1.txt:1: nested file one hello
+sub\nested2.txt:1: nested file two HELLO

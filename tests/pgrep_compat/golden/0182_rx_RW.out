@@ -1,0 +1,16 @@
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_lf.txt:9: if (x == 1) { return foo(bar); }
+sjis_cr.txt:9: if (x == 1) { return foo(bar); }
+euc_crlf.txt:9: if (x == 1) { return foo(bar); }
+jis_crlf.txt:5: ”¼Šp????‚Æ????
+jis_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8bom_lf.txt:9: if (x == 1) { return foo(bar); }
+utf16le_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf16be_lf.txt:9: if (x == 1) { return foo(bar); }
+utf7_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8_lf.txt:9: if (x == 1) { return foo(bar); }
+utf16le_cr.txt:9: if (x == 1) { return foo(bar); }
+euc_lf.txt:9: if (x == 1) { return foo(bar); }
+trailing_newline.txt:9: if (x == 1) { return foo(bar); }

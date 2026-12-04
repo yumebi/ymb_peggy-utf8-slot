@@ -1,0 +1,15 @@
+sjis_crlf.txt:1: Hello World hello world
+sjis_lf.txt:1: Hello World hello world
+sjis_cr.txt:1: Hello World hello world
+euc_crlf.txt:1: Hello World hello world
+jis_crlf.txt:1: Hello World hello world
+utf8_crlf.txt:1: Hello World hello world
+utf8bom_lf.txt:1: Hello World hello world
+utf16le_crlf.txt:1: Hello World hello world
+utf16be_lf.txt:1: Hello World hello world
+utf7_crlf.txt:1: Hello World hello world
+sjis_crlf.txt:1: Hello World hello world
+utf8_lf.txt:1: Hello World hello world
+utf16le_cr.txt:1: Hello World hello world
+euc_lf.txt:1: Hello World hello world
+trailing_newline.txt:1: Hello World hello world

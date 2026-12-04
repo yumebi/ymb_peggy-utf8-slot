@@ -1,0 +1,16 @@
+sjis_crlf.txt:10: path\to\file.txt and C:\dir
+sjis_lf.txt:10: path\to\file.txt and C:\dir
+sjis_cr.txt:10: path\to\file.txt and C:\dir
+euc_crlf.txt:10: path\to\file.txt and C:\dir
+jis_crlf.txt:10: path\to\file.txt and C:\dir
+utf8_crlf.txt:10: path\to\file.txt and C:\dir
+utf8bom_lf.txt:10: path\to\file.txt and C:\dir
+utf16le_crlf.txt:10: path\to\file.txt and C:\dir
+utf16be_lf.txt:10: path\to\file.txt and C:\dir
+utf7_crlf.txt:10: path\to\file.txt and C:\dir
+sjis_crlf.txt:10: path\to\file.txt and C:\dir
+utf8_lf.txt:10: path\to\file.txt and C:\dir
+utf16le_cr.txt:10: path\to\file.txt and C:\dir
+euc_lf.txt:10: path\to\file.txt and C:\dir
+trailing_newline.txt:10: path\to\file.txt and C:\dir
+long_line.txt:1: abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc NEEDLE xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz 

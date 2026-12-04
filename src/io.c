@@ -87,12 +87,41 @@ static struct { FILE *f; char path[MAX_PATH]; } g_tmp[MAXT];
 #define MAXW 16
 static struct { FILE *f; char path[MAX_PATH]; } g_w[MAXW];
 
+/* Whole-buffer UTF-8 well-formedness.  The fix-ups below rewrite byte patterns, which is only safe when the file really
+ * is UTF-8: EUC-JP or Shift_JIS text can contain F0..F4 followed by bytes in 80..BF too.  allow_cesu accepts surrogate
+ * halves encoded as 3 bytes (what Peggy's writer produces).  A NUL byte means UTF-16 or binary: not UTF-8 text. */
+static int valid_utf8(const uint8_t *p, const uint8_t *end, int allow_cesu)
+{
+    while (p < end) {
+        uint8_t c = *p;
+        if (c == 0) return 0;
+        if (c < 0x80) { p++; continue; }
+        if (c >= 0xC2 && c <= 0xDF) { if (end - p < 2 || !is_cont(p[1])) return 0; p += 2; continue; }
+        if (c >= 0xE0 && c <= 0xEF) {
+            if (end - p < 3 || !is_cont(p[1]) || !is_cont(p[2])) return 0;
+            if (c == 0xE0 && p[1] < 0xA0) return 0;                       /* overlong */
+            if (c == 0xED && p[1] >= 0xA0 && !allow_cesu) return 0;       /* surrogate half */
+            p += 3; continue;
+        }
+        if (c >= 0xF0 && c <= 0xF4) {
+            if (end - p < 4 || !is_cont(p[1]) || !is_cont(p[2]) || !is_cont(p[3])) return 0;
+            if (c == 0xF0 && p[1] < 0x90) return 0;                       /* overlong */
+            if (c == 0xF4 && p[1] > 0x8F) return 0;                       /* above U+10FFFF */
+            p += 4; continue;
+        }
+        return 0;
+    }
+    return 1;
+}
+
 static FILE *convert_for_load(FILE *f, const char *path)
 {
     DWORD n;
     uint8_t *b = read_file(path, &n);
     if (!b) return f;
     const uint8_t *end = b + n;
+    /* a UTF-8 BOM is fine; anything that is not UTF-8 is left alone */
+    if (!valid_utf8(b, end, 0)) { free(b); return f; }
     long cnt = 0;
     for (const uint8_t *p = b; p < end; p++)
         if (*p >= 0xF0 && is_utf8_4(p, end)) { cnt++; p += 3; }
@@ -134,6 +163,7 @@ static void fix_saved(const char *path)
     uint8_t *b = read_file(path, &n);
     if (!b) return;
     const uint8_t *end = b + n;
+    if (!valid_utf8(b, end, 1)) { free(b); return; }                 /* a Shift_JIS / EUC / UTF-16 save is never touched */
     long cnt = 0;
     for (const uint8_t *p = b; p + 6 <= end; p++)
         if (p[0] == 0xED && p[1] >= 0xA0 && p[1] <= 0xAF && p[3] == 0xED && p[4] >= 0xB0 && p[4] <= 0xBF) { cnt++; p += 5; }

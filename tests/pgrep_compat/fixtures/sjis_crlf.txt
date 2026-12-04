@@ -1,0 +1,11 @@
+Hello World hello world
+テスト文字列とひらがなとカタカナ
+abc123 ABC_def foo_bar Foo_Bar
+全角ＡＢＣ１２３と半角ABC123
+半角ｶﾀｶﾅとｶﾞﾎﾟ
+漢字かな交じり文 日本語のテキスト
+
+tab	here and  two  spaces
+if (x == 1) { return foo(bar); }
+path\to\file.txt and C:\dir
+last line without newline

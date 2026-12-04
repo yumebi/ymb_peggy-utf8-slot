@@ -1,0 +1,30 @@
+sjis_crlf.txt:1: Hello World hello world
+sjis_crlf.txt:2: テスト文字列とひらがなとカタカナ
+sjis_lf.txt:1: Hello World hello world
+sjis_lf.txt:2: テスト文字列とひらがなとカタカナ
+sjis_cr.txt:1: Hello World hello world
+sjis_cr.txt:2: テスト文字列とひらがなとカタカナ
+euc_crlf.txt:1: Hello World hello world
+euc_crlf.txt:2: テスト文字列とひらがなとカタカナ
+jis_crlf.txt:1: Hello World hello world
+jis_crlf.txt:2: テスト文字列とひらがなとカタカナ
+utf8_crlf.txt:1: Hello World hello world
+utf8_crlf.txt:2: テスト文字列とひらがなとカタカナ
+utf8bom_lf.txt:1: Hello World hello world
+utf8bom_lf.txt:2: テスト文字列とひらがなとカタカナ
+utf16le_crlf.txt:1: Hello World hello world
+utf16le_crlf.txt:2: テスト文字列とひらがなとカタカナ
+utf16be_lf.txt:1: Hello World hello world
+utf16be_lf.txt:2: テスト文字列とひらがなとカタカナ
+utf7_crlf.txt:1: Hello World hello world
+utf7_crlf.txt:2: テスト文字列とひらがなとカタカナ
+sjis_crlf.txt:1: Hello World hello world
+sjis_crlf.txt:2: テスト文字列とひらがなとカタカナ
+utf8_lf.txt:1: Hello World hello world
+utf8_lf.txt:2: テスト文字列とひらがなとカタカナ
+utf16le_cr.txt:1: Hello World hello world
+utf16le_cr.txt:2: テスト文字列とひらがなとカタカナ
+euc_lf.txt:1: Hello World hello world
+euc_lf.txt:2: テスト文字列とひらがなとカタカナ
+trailing_newline.txt:1: Hello World hello world
+trailing_newline.txt:2: テスト文字列とひらがなとカタカナ

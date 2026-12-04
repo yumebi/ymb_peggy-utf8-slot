@@ -1,0 +1,11 @@
+Hello World hello world
++MMYwuTDIZYdbV1IXMGgwcjCJMEwwajBoMKswvzCrMMo
+abc123 ABC_def foo_bar Foo_Bar
++UWiJ0v8h/yL/I/8R/xL/EzBoU0qJ0g-ABC123
++U0qJ0v92/4D/dv+FMGj/dv+e/47/nw
++byJbVzBLMGpOpDBYMIplhw +ZeVnLIqeMG4wxjCtMLkwyA
+
+tab	here and  two  spaces
+if (x == 1) { return foo(bar); }
+path+AFw-to+AFw-file.txt and C:+AFw-dir
+last line without newline

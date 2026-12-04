@@ -1,0 +1,15 @@
+sjis_crlf.txt:8: tab	here and  two  spaces
+sjis_lf.txt:8: tab	here and  two  spaces
+sjis_cr.txt:8: tab	here and  two  spaces
+euc_crlf.txt:8: tab	here and  two  spaces
+jis_crlf.txt:8: tab	here and  two  spaces
+utf8_crlf.txt:8: tab	here and  two  spaces
+utf8bom_lf.txt:8: tab	here and  two  spaces
+utf16le_crlf.txt:8: tab	here and  two  spaces
+utf16be_lf.txt:8: tab	here and  two  spaces
+utf7_crlf.txt:8: tab	here and  two  spaces
+sjis_crlf.txt:8: tab	here and  two  spaces
+utf8_lf.txt:8: tab	here and  two  spaces
+utf16le_cr.txt:8: tab	here and  two  spaces
+euc_lf.txt:8: tab	here and  two  spaces
+trailing_newline.txt:8: tab	here and  two  spaces

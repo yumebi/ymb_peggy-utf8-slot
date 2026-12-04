@@ -1,0 +1,53 @@
+sjis_crlf.txt:2: テスト文字列とひらがなとカタカナ
+sjis_crlf.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+sjis_crlf.txt:6: 漢字かな交じり文 日本語のテキスト
+sjis_crlf.txt:7: 
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_cr.txt:2: テスト文字列とひらがなとカタカナ
+sjis_cr.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+sjis_cr.txt:6: 漢字かな交じり文 日本語のテキスト
+sjis_cr.txt:7: 
+sjis_cr.txt:9: if (x == 1) { return foo(bar); }
+euc_crlf.txt:2: テスト文字列とひらがなとカタカナ
+euc_crlf.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+euc_crlf.txt:6: 漢字かな交じり文 日本語のテキスト
+euc_crlf.txt:7: 
+euc_crlf.txt:9: if (x == 1) { return foo(bar); }
+jis_crlf.txt:2: テスト文字列とひらがなとカタカナ
+jis_crlf.txt:5: 半角????と????
+jis_crlf.txt:6: 漢字かな交じり文 日本語のテキスト
+jis_crlf.txt:7: 
+jis_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8_crlf.txt:2: テスト文字列とひらがなとカタカナ
+utf8_crlf.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+utf8_crlf.txt:6: 漢字かな交じり文 日本語のテキスト
+utf8_crlf.txt:7: 
+utf8_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf16le_crlf.txt:2: テスト文字列とひらがなとカタカナ
+utf16le_crlf.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+utf16le_crlf.txt:6: 漢字かな交じり文 日本語のテキスト
+utf16le_crlf.txt:7: 
+utf16le_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf7_crlf.txt:2: テスト文字列とひらがなとカタカナ
+utf7_crlf.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+utf7_crlf.txt:6: 漢字かな交じり文 日本語のテキスト
+utf7_crlf.txt:7: 
+utf7_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_crlf.txt:2: テスト文字列とひらがなとカタカナ
+sjis_crlf.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+sjis_crlf.txt:6: 漢字かな交じり文 日本語のテキスト
+sjis_crlf.txt:7: 
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf16le_cr.txt:2: テスト文字列とひらがなとカタカナ
+utf16le_cr.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+utf16le_cr.txt:6: 漢字かな交じり文 日本語のテキスト
+utf16le_cr.txt:7: 
+utf16le_cr.txt:9: if (x == 1) { return foo(bar); }
+trailing_newline.txt:2: テスト文字列とひらがなとカタカナ
+trailing_newline.txt:5: 半角ｶﾀｶﾅとｶﾞﾎﾟ
+trailing_newline.txt:6: 漢字かな交じり文 日本語のテキスト
+trailing_newline.txt:7: 
+trailing_newline.txt:9: if (x == 1) { return foo(bar); }
+only_newlines.txt:1: 
+only_newlines.txt:2: 
+only_newlines.txt:3: 

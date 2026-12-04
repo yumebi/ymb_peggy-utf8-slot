@@ -1,0 +1,32 @@
+sjis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_cr.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_cr.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+euc_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+euc_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+jis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+jis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf8_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8bom_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf8bom_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16le_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf16le_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16be_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf16be_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf7_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf7_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf8_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16le_cr.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf16le_cr.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+euc_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+euc_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+mixed_case.txt:1: Alpha alpha ALPHA aLpHa
+mixed_case.txt:2: Beta BETA beta
+trailing_newline.txt:3: abc123 ABC_def foo_bar Foo_Bar
+trailing_newline.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123

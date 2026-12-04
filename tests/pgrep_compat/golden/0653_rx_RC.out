@@ -1,0 +1,15 @@
+sjis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_cr.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+euc_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+jis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8bom_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16le_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16be_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf7_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+sjis_crlf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf8_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+utf16le_cr.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+euc_lf.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123
+trailing_newline.txt:4: ‘SŠp‚`‚a‚b‚P‚Q‚R‚Æ”¼ŠpABC123

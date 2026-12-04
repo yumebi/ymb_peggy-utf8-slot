@@ -1,0 +1,47 @@
+sjis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_crlf.txt:8: tab	here and  two  spaces
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_lf.txt:8: tab	here and  two  spaces
+sjis_lf.txt:9: if (x == 1) { return foo(bar); }
+sjis_cr.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_cr.txt:8: tab	here and  two  spaces
+sjis_cr.txt:9: if (x == 1) { return foo(bar); }
+euc_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+euc_crlf.txt:8: tab	here and  two  spaces
+euc_crlf.txt:9: if (x == 1) { return foo(bar); }
+jis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+jis_crlf.txt:8: tab	here and  two  spaces
+jis_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf8_crlf.txt:8: tab	here and  two  spaces
+utf8_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8bom_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf8bom_lf.txt:8: tab	here and  two  spaces
+utf8bom_lf.txt:9: if (x == 1) { return foo(bar); }
+utf16le_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf16le_crlf.txt:8: tab	here and  two  spaces
+utf16le_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf16be_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf16be_lf.txt:8: tab	here and  two  spaces
+utf16be_lf.txt:9: if (x == 1) { return foo(bar); }
+utf7_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf7_crlf.txt:8: tab	here and  two  spaces
+utf7_crlf.txt:9: if (x == 1) { return foo(bar); }
+sjis_crlf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+sjis_crlf.txt:8: tab	here and  two  spaces
+sjis_crlf.txt:9: if (x == 1) { return foo(bar); }
+utf8_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf8_lf.txt:8: tab	here and  two  spaces
+utf8_lf.txt:9: if (x == 1) { return foo(bar); }
+utf16le_cr.txt:3: abc123 ABC_def foo_bar Foo_Bar
+utf16le_cr.txt:8: tab	here and  two  spaces
+utf16le_cr.txt:9: if (x == 1) { return foo(bar); }
+euc_lf.txt:3: abc123 ABC_def foo_bar Foo_Bar
+euc_lf.txt:8: tab	here and  two  spaces
+euc_lf.txt:9: if (x == 1) { return foo(bar); }
+mixed_case.txt:2: Beta BETA beta
+trailing_newline.txt:3: abc123 ABC_def foo_bar Foo_Bar
+trailing_newline.txt:8: tab	here and  two  spaces
+trailing_newline.txt:9: if (x == 1) { return foo(bar); }
+long_line.txt:1: abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc abc NEEDLE xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz xyz 
