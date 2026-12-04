@@ -57,6 +57,14 @@ FUZZY_PATTERNS = ['hello', 'ABC', 'ｶﾀｶﾅ', 'あ', 'ア', 'ﾃｽﾄ', '�
 FUZZY_FLAGS = ['F' + ('0' * i) + '1' for i in range(16)] + ['F' + '1' * 16, 'F' + '10' * 8, 'F0', 'F']
 
 
+CLASS_PATTERNS = ['[[:%s:]]' % n for n in ('alnum', 'alpha', 'ascii', 'blank', 'cntrl', 'digit', 'graph', 'lower', 'print',
+                  'punct', 'space', 'upper', 'xdigit', '^alnum', '^alpha', '^ascii', '^blank', '^cntrl', '^digit', '^lower',
+                  '^space', '^upper', '^xdigit', '^graph', '^print', '^punct')]
+CLASS_PATTERNS += [r'\w', r'\W', r'\s', r'\S', r'\d', r'\D', r'\z', r'\Z', r'\k', r'\K', r'\h', r'\H', r'\j', r'\J',
+                   r'\y', r'\Y', r'[\w]', r'[\W]', r'[\s]', r'[\S]', '[a-f]', '[^a-f]', '[A-F]', '[^A-F]', '[a-zA-Z]',
+                   r'[\x80-\xff]', r'[\x00-\x1f]', '[ -/]', '[:-@]', '[[-`]', '[{-~]']
+
+
 def script(opt, ptn, files=FILES):
     lines = [f'OPT {opt}', f'PTN {ptn}'] + [f'{c} {f}' for c, f in files]
     return '\r\n'.join(lines) + '\r\n'
@@ -84,6 +92,10 @@ def main():
         for fl in FUZZY_FLAGS:
             add(f'fuzzy_{fl}', script(fl, ptn))
             add(f'fuzzy_R{fl}', script('R' + fl, ptn))
+    # character classes against every byte value
+    for ptn in CLASS_PATTERNS:
+        for opt in ('R', 'RC'):
+            add(f'class_{opt}', f'OPT {opt}\r\nPTN {ptn}\r\nSJIS allbytes.txt\r\n')
     # protocol edge cases
     edge = [
         ('no_pattern', 'OPT \r\nSJIS sjis_crlf.txt\r\n'),

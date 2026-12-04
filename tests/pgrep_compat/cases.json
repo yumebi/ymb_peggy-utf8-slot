@@ -5840,187 +5840,757 @@
 "script": "OPT RF\r\nPTN foo_bar\r\nSJIS sjis_crlf.txt\r\nSJIS sjis_lf.txt\r\nSJIS sjis_cr.txt\r\nEUC euc_crlf.txt\r\nJIS jis_crlf.txt\r\nU8 utf8_crlf.txt\r\nU8 utf8bom_lf.txt\r\nU16 utf16le_crlf.txt\r\nU16BE utf16be_lf.txt\r\nU7 utf7_crlf.txt\r\nAUTO sjis_crlf.txt\r\nAUTO utf8_lf.txt\r\nAUTO utf16le_cr.txt\r\nAUTO euc_lf.txt\r\nASC mixed_case.txt\r\nSJIS trailing_newline.txt\r\nSJIS empty.txt\r\nSJIS only_newlines.txt\r\nSJIS long_line.txt\r\n"
 },
 {
-"id": "1168_edge_no_pattern",
+"id": "1168_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:alnum:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1169_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:alnum:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1170_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:alpha:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1171_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:alpha:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1172_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:ascii:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1173_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:ascii:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1174_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:blank:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1175_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:blank:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1176_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:cntrl:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1177_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:cntrl:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1178_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:digit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1179_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:digit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1180_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:graph:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1181_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:graph:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1182_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:lower:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1183_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:lower:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1184_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:print:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1185_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:print:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1186_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:punct:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1187_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:punct:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1188_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:space:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1189_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:space:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1190_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:upper:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1191_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:upper:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1192_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:xdigit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1193_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:xdigit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1194_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^alnum:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1195_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^alnum:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1196_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^alpha:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1197_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^alpha:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1198_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^ascii:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1199_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^ascii:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1200_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^blank:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1201_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^blank:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1202_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^cntrl:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1203_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^cntrl:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1204_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^digit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1205_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^digit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1206_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^lower:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1207_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^lower:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1208_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^space:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1209_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^space:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1210_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^upper:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1211_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^upper:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1212_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^xdigit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1213_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^xdigit:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1214_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^graph:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1215_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^graph:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1216_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^print:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1217_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^print:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1218_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[:^punct:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1219_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[:^punct:]]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1220_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\w\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1221_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\w\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1222_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\W\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1223_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\W\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1224_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\s\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1225_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\s\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1226_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\S\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1227_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\S\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1228_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\d\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1229_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\d\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1230_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\D\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1231_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\D\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1232_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\z\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1233_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\z\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1234_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\Z\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1235_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\Z\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1236_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\k\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1237_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\k\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1238_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\K\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1239_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\K\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1240_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\h\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1241_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\h\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1242_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\H\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1243_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\H\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1244_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\j\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1245_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\j\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1246_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\J\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1247_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\J\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1248_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\y\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1249_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\y\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1250_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN \\Y\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1251_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN \\Y\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1252_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [\\w]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1253_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [\\w]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1254_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [\\W]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1255_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [\\W]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1256_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [\\s]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1257_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [\\s]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1258_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [\\S]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1259_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [\\S]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1260_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [a-f]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1261_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [a-f]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1262_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [^a-f]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1263_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [^a-f]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1264_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [A-F]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1265_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [A-F]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1266_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [^A-F]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1267_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [^A-F]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1268_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [a-zA-Z]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1269_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [a-zA-Z]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1270_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [\\x80-\\xff]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1271_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [\\x80-\\xff]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1272_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [\\x00-\\x1f]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1273_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [\\x00-\\x1f]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1274_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [ -/]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1275_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [ -/]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1276_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [:-@]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1277_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [:-@]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1278_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [[-`]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1279_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [[-`]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1280_class_R",
+"kind": "cp932",
+"script": "OPT R\r\nPTN [{-~]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1281_class_RC",
+"kind": "cp932",
+"script": "OPT RC\r\nPTN [{-~]\r\nSJIS allbytes.txt\r\n"
+},
+{
+"id": "1282_edge_no_pattern",
 "kind": "cp932",
 "script": "OPT \r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1169_edge_empty_pattern",
+"id": "1283_edge_empty_pattern",
 "kind": "cp932",
 "script": "OPT \r\nPTN \r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1170_edge_no_opt",
+"id": "1284_edge_no_opt",
 "kind": "cp932",
 "script": "PTN hello\r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1171_edge_lf_script",
+"id": "1285_edge_lf_script",
 "kind": "cp932",
 "script": "OPT \nPTN hello\nSJIS sjis_crlf.txt\n"
 },
 {
-"id": "1172_edge_no_trailing_eol",
+"id": "1286_edge_no_trailing_eol",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nSJIS sjis_crlf.txt"
 },
 {
-"id": "1173_edge_blank_lines",
+"id": "1287_edge_blank_lines",
 "kind": "cp932",
 "script": "OPT \r\n\r\nPTN hello\r\n\r\nSJIS sjis_crlf.txt\r\n\r\n"
 },
 {
-"id": "1174_edge_unknown_command",
+"id": "1288_edge_unknown_command",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nBOGUS x\r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1175_edge_lowercase_command",
+"id": "1289_edge_lowercase_command",
 "kind": "cp932",
 "script": "opt \r\nptn hello\r\nsjis sjis_crlf.txt\r\n"
 },
 {
-"id": "1176_edge_missing_file",
+"id": "1290_edge_missing_file",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nSJIS missing.txt\r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1177_edge_two_patterns",
+"id": "1291_edge_two_patterns",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nSJIS sjis_crlf.txt\r\nPTN World\r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1178_edge_opt_between",
+"id": "1292_edge_opt_between",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nSJIS sjis_crlf.txt\r\nOPT C\r\nSJIS mixed_case.txt\r\nOPT \r\nSJIS mixed_case.txt\r\n"
 },
 {
-"id": "1179_edge_opt_late",
+"id": "1293_edge_opt_late",
 "kind": "cp932",
 "script": "PTN alpha\r\nOPT C\r\nSJIS mixed_case.txt\r\n"
 },
 {
-"id": "1180_edge_pattern_trailing_space",
+"id": "1294_edge_pattern_trailing_space",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello \r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1181_edge_pattern_leading_space",
+"id": "1295_edge_pattern_leading_space",
 "kind": "cp932",
 "script": "OPT \r\nPTN  hello\r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1182_edge_path_with_space_less",
+"id": "1296_edge_path_with_space_less",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nSJIS sub\\nested1.txt\r\nSJIS sub/nested2.txt\r\n"
 },
 {
-"id": "1183_edge_wild_sub",
+"id": "1297_edge_wild_sub",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nWILD sub\\*.txt\r\n"
 },
 {
-"id": "1184_edge_wild_all_txt",
+"id": "1298_edge_wild_all_txt",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nWILD *.txt\r\n"
 },
 {
-"id": "1185_edge_wild_question",
+"id": "1299_edge_wild_question",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nWILD sjis_c?lf.txt\r\n"
 },
 {
-"id": "1186_edge_wild_nomatch",
+"id": "1300_edge_wild_nomatch",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nWILD nothing*.zzz\r\n"
 },
 {
-"id": "1187_edge_wild_dir_only",
+"id": "1301_edge_wild_dir_only",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nWILD sub\r\n"
 },
 {
-"id": "1188_edge_wild_abs_like",
+"id": "1302_edge_wild_abs_like",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nWILD .\\sub\\*.txt\r\n"
 },
 {
-"id": "1189_edge_iji_skip",
+"id": "1303_edge_iji_skip",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nIJI skipme\r\nWILD skipme\\*.txt\r\nWILD sub\\*.txt\r\n"
 },
 {
-"id": "1190_edge_iji_ext",
+"id": "1304_edge_iji_ext",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nIJI .txt\r\nWILD sub\\*.txt\r\nAUTO sub\\nested1.txt\r\n"
 },
 {
-"id": "1191_edge_iji_empty",
+"id": "1305_edge_iji_empty",
 "kind": "cp932",
 "script": "OPT \r\nPTN hello\r\nIJI \r\nWILD sub\\*.txt\r\n"
 },
 {
-"id": "1192_edge_bin_file",
+"id": "1306_edge_bin_file",
 "kind": "cp932",
 "script": "OPT \r\nPTN a\r\nBIN binary.bin\r\nASC binary.bin\r\nSJIS binary.bin\r\nAUTO binary.bin\r\n"
 },
 {
-"id": "1193_edge_auto_every_file",
+"id": "1307_edge_auto_every_file",
 "kind": "cp932",
 "script": "OPT \r\nPTN テスト\r\nAUTO sjis_crlf.txt\r\nAUTO euc_crlf.txt\r\nAUTO jis_crlf.txt\r\nAUTO utf8_crlf.txt\r\nAUTO utf8bom_crlf.txt\r\nAUTO utf16le_crlf.txt\r\nAUTO utf16be_crlf.txt\r\nAUTO utf7_crlf.txt\r\nAUTO sjis_lf.txt\r\nAUTO euc_lf.txt\r\nAUTO utf8_lf.txt\r\nAUTO utf16le_lf.txt\r\n"
 },
 {
-"id": "1194_edge_wrong_encoding",
+"id": "1308_edge_wrong_encoding",
 "kind": "cp932",
 "script": "OPT \r\nPTN テスト\r\nSJIS utf8_crlf.txt\r\nU8 sjis_crlf.txt\r\nEUC sjis_crlf.txt\r\nU16 sjis_crlf.txt\r\n"
 },
 {
-"id": "1195_edge_empty_script",
+"id": "1309_edge_empty_script",
 "kind": "cp932",
 "script": ""
 },
 {
-"id": "1196_edge_only_opt",
+"id": "1310_edge_only_opt",
 "kind": "cp932",
 "script": "OPT R\r\n"
 },
 {
-"id": "1197_edge_regex_error_then_ok",
+"id": "1311_edge_regex_error_then_ok",
 "kind": "cp932",
 "script": "OPT R\r\nPTN (\r\nSJIS sjis_crlf.txt\r\nPTN hello\r\nSJIS sjis_crlf.txt\r\n"
 },
 {
-"id": "1198_edge_long_line_hit",
+"id": "1312_edge_long_line_hit",
 "kind": "cp932",
 "script": "OPT \r\nPTN NEEDLE\r\nSJIS long_line.txt\r\n"
 },
 {
-"id": "1199_edge_long_line_rx",
+"id": "1313_edge_long_line_rx",
 "kind": "cp932",
 "script": "OPT R\r\nPTN y.z\r\nSJIS long_line.txt\r\n"
 },
 {
-"id": "1200_edge_very_long_line_hit",
+"id": "1314_edge_very_long_line_hit",
 "kind": "cp932",
 "script": "OPT \r\nPTN NEEDLE\r\nSJIS very_long_line.txt\r\nU8 very_long_line.txt\r\n"
 },
 {
-"id": "1201_edge_very_long_line_head",
+"id": "1315_edge_very_long_line_head",
 "kind": "cp932",
 "script": "OPT \r\nPTN abc\r\nSJIS very_long_line.txt\r\n"
 },
 {
-"id": "1202_edge_very_long_line_rx",
+"id": "1316_edge_very_long_line_rx",
 "kind": "cp932",
 "script": "OPT R\r\nPTN NEEDLE.*xyz\r\nSJIS very_long_line.txt\r\n"
 },
 {
-"id": "1203_edge_non_cp932",
+"id": "1317_edge_non_cp932",
 "kind": "slot",
 "script": "OPT \r\nPTN plain\r\nU8 non_cp932_utf8.txt\r\nAUTO non_cp932_utf8.txt\r\n"
 },
 {
-"id": "1204_edge_non_cp932_rx",
+"id": "1318_edge_non_cp932_rx",
 "kind": "slot",
 "script": "OPT R\r\nPTN \\?\r\nU8 non_cp932_utf8.txt\r\n"
 }

@@ -42,6 +42,8 @@ def main():
     put('long_line.txt', ('abc ' * 100 + 'NEEDLE ' + 'xyz ' * 100).encode('cp932'))
     put('very_long_line.txt', ('abc ' * 16000 + 'NEEDLE ' + 'xyz ' * 16000).encode('cp932'))      # > 65000 characters
     put('binary.bin', bytes(range(256)) * 4)
+    # one line per byte value (lead bytes pair with the CR of their line end, as they do in the original)
+    put('allbytes.txt', b''.join(bytes([b]) + b'\r\n' for b in range(256) if b not in (0x0A, 0x0D)))
     put('non_cp932_utf8.txt', 'wave dash 〜 and emoji 😀 and 汉字 한글\r\nplain line\r\n'.encode('utf-8'))
     put('mixed_case.txt', 'Alpha alpha ALPHA aLpHa\r\nBeta BETA beta\r\n'.encode('cp932'))
     put('sub/nested1.txt', 'nested file one hello\r\n'.encode('cp932'))

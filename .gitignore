@@ -24,3 +24,6 @@ tools/llvm/
 peggy_test*/
 inst_test/
 *.log
+
+tests/pgrep_compat/fixtures/rand/
+tests/pgrep_compat/fixtures/slots/

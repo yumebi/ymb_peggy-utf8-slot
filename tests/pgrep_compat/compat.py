@@ -51,6 +51,7 @@ def main():
     ap.add_argument('--jobs', type=int, default=8)
     ap.add_argument('--show', type=int, default=8, help='how many differing cases to print')
     ap.add_argument('--only', help='run only cases whose id contains this text')
+    ap.add_argument('--skip', action='append', default=[], help='skip cases whose id contains this text (e.g. fuzzy)')
     ap.add_argument('--all', action='store_true', help='check: include the "slot" cases (characters outside CP932; a slot-aware build differs from the original by design)')
     args = ap.parse_args()
 
@@ -61,6 +62,8 @@ def main():
     cases = load_cases()
     if args.only:
         cases = [c for c in cases if args.only in c['id']]
+    for sk in args.skip:
+        cases = [c for c in cases if sk not in c['id']]
     if args.mode == 'check' and not args.all:
         cases = [c for c in cases if c.get('kind') != 'slot']
     os.makedirs(GOLD, exist_ok=True)

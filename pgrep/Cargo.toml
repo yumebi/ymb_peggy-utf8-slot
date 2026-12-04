@@ -1,0 +1,21 @@
+[package]
+name = "pgrep"
+version = "0.1.0"
+edition = "2021"
+description = "A fast, drop-in replacement for Peggy Pro's pgrep.exe (search in files)"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "pgrep"
+path = "src/main.rs"
+
+[dependencies]
+memchr = "2"
+windows-sys = { version = "0.59", features = ["Win32_Globalization", "Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_IO"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

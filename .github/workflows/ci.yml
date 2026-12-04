@@ -59,3 +59,27 @@ jobs:
           name: utf8slot-dll
           path: build/utf8slot.dll
           if-no-files-found: error
+
+  pgrep:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the Rust pgrep (without the fuzzy-search table, which comes from the original program)
+        shell: bash
+        working-directory: pgrep
+        run: cargo build --release
+
+      - name: Compatibility with the original pgrep.exe (recorded outputs)
+        shell: bash
+        run: |
+          # as the original: no slots; fuzzy-search cases need the table that is not in the repository
+          PGREP_NO_SLOTS=1 python tests/pgrep_compat/compat.py check --exe pgrep/target/release/pgrep.exe --skip fuzzy
+          # with slots (characters outside CP932 are not involved in these cases)
+          SLOT_PERSIST=0 python tests/pgrep_compat/compat.py check --exe pgrep/target/release/pgrep.exe --skip fuzzy
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pgrep-exe
+          path: pgrep/target/release/pgrep.exe
+          if-no-files-found: error
