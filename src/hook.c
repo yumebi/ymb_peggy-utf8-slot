@@ -332,6 +332,35 @@ static int is_pgrep(void)
 
 __declspec(dllexport) void DllInit(void) {}
 
+/* Experimental, opt-in: make the process system-DPI aware so Windows stops bitmap-scaling (blurring) the UI at
+   125%+ scaling.  Enabled by the environment variable SLOT_DPI_AWARE=1 or the registry value
+   HKCU\Software\PeggyUtf8Slot\DpiAware (DWORD 1).  Peggy lays out controls in fixed pixels, so dialogs may look
+   small or cramped at high scaling; that is why it is off by default. */
+static int dpi_requested(void)
+{
+    char v[8];
+    if (GetEnvironmentVariableA("SLOT_DPI_AWARE", v, sizeof v)) return v[0] != '0';
+    HKEY k;
+    DWORD val = 0, n = sizeof val, type = 0;
+    if (RegOpenKeyExW(HKEY_CURRENT_USER, L"Software\\PeggyUtf8Slot", 0, KEY_READ, &k) == ERROR_SUCCESS) {
+        if (RegQueryValueExW(k, L"DpiAware", NULL, &type, (LPBYTE)&val, &n) != ERROR_SUCCESS || type != REG_DWORD) val = 0;
+        RegCloseKey(k);
+    }
+    return val != 0;
+}
+
+static void dpi_enable(void)
+{
+    HMODULE u = GetModuleHandleA("USER32.dll");
+    if (!u) return;
+    typedef BOOL (WINAPI *SetCtx)(HANDLE);
+    SetCtx ctx = (SetCtx)(void *)GetProcAddress(u, "SetProcessDpiAwarenessContext");
+    if (ctx && ctx((HANDLE)(INT_PTR)-2)) { Slot_Log("DPI: system aware (context)"); return; }   /* DPI_AWARENESS_CONTEXT_SYSTEM_AWARE */
+    typedef BOOL (WINAPI *SetAware)(void);
+    SetAware old = (SetAware)(void *)GetProcAddress(u, "SetProcessDPIAware");
+    if (old) Slot_Log("DPI: SetProcessDPIAware -> %d", old());
+}
+
 BOOL WINAPI DllMain(HINSTANCE inst, DWORD reason, LPVOID res)
 {
     (void)res;
@@ -351,6 +380,7 @@ BOOL WINAPI DllMain(HINSTANCE inst, DWORD reason, LPVOID res)
             Pg_Install(exe);
             return TRUE;
         }
+        if (dpi_requested()) dpi_enable();
         for (size_t i = 0; i < sizeof g_hooks / sizeof g_hooks[0]; i++)
             if (mask & (1ul << i)) hook_one(exe, &g_hooks[i]);
         /* MFC42.DLL converts Unicode <-> ANSI itself (CString, window text of Unicode controls) */
