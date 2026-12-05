@@ -26,6 +26,8 @@ $CC -O2 -Wall -shared -static -Wl,--kill-at -o build/utf8slot.dll \
     -luser32 -lgdi32 -limm32 -lshell32 -ladvapi32 -lcomdlg32
 $CC -O2 -Wall -o build/test.exe src/test.c src/slot.c -static -luser32
 ./build/test.exe
+# optional: wrapper that lets Universal Ctags serve as Peggy's TAGS command (not Universal Ctags itself)
+$CC -O2 -Wall -o build/ctagsw.exe tools/ctagsw/ctagsw.c src/slot.c -static -luser32
 
 python tools/patch_import.py "$ORIG" build/peggypro.exe utf8slot.dll
 PGREP="${2:-$(dirname "$ORIG")/pgrep.exe}"
@@ -46,6 +48,6 @@ else
     echo "warning: pgrep.exe not found ($PGREP); \"Search in files\" will not handle non-CP932 characters" >&2
 fi
 
-cp build/peggypro.exe build/utf8slot.dll dist/
+cp build/peggypro.exe build/utf8slot.dll build/ctagsw.exe dist/
 echo "OK: dist/peggypro.exe + dist/utf8slot.dll"
 echo "Installer (optional, Inno Setup 6):  ISCC.exe installer/peggy_utf8.iss"

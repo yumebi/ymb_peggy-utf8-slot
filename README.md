@@ -37,7 +37,7 @@ Peggy は内部が CP932(Shift_JIS)固定のため、CP932 に無い文字(絵�
 ## Universal Ctags を使う(任意)
 同梱の ctags 5.6J1 は非 ASCII の識別子が取れない。代わりに [Universal Ctags](https://github.com/universal-ctags/ctags-win32/releases)(Windows 版)を使うには:
 
-1. ラッパーをビルドする(`clang` は llvm-mingw など。32/64 ビットどちらでもよい)。
+1. ラッパーを用意する。インストーラーで、タスク「Universal Ctags 用ラッパー(ctagsw)」にチェックを入れる(既定はオフ)と、Peggy のフォルダーの `ctagsw\` に入る。自分でビルドするなら(`build.sh` も `build/ctagsw.exe` を作る):
    ```
    clang -O2 -o ctagsw.exe tools/ctagsw/ctagsw.c src/slot.c -luser32
    ```
