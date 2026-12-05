@@ -48,7 +48,7 @@ Peggy は内部が CP932(Shift_JIS)固定のため、CP932 に無い文字(絵�
 `CTAGSW_LOG=<ファイル>` で、Peggy から受け取ったコマンドラインを記録する。Universal Ctags のバイナリは、このリポジトリには含めない。
 
 ## Universal Ctags の制限
-- Peggy が TAGS を作る対象は、Peggy の言語定義(`share\ctagsdef.txt`)にある言語だけ。Python や Go のファイルは、Universal Ctags が対応していても、Peggy が渡さないためタグにならない。
+- Peggy が TAGS を作る対象は、Peggy の言語定義(`share\ctagsdef.txt`)にある言語だけ。Python や Go のファイルは、Universal Ctags が対応していても、タグにならない。`ctagsdef.txt` に `Python` の行はあるが、Peggy 4.63 本体に Python の言語モードがなく、`.py` はテキスト扱いでタグの対象にならない(Go は `ctagsdef.txt` にも無い)。`ctagsdef.txt` の編集では解決しない。
 - C は Universal Ctags でも非 ASCII の識別子が切れる(`変数A` が `A` になる)。JS などは取れる。
 - Peggy が `-e`(etags 形式)で呼ぶ前提の検証。CP932 外の文字(絵文字など)の識別子は、変換までは CLI で確認したが、Peggy の画面では未確認。
 
