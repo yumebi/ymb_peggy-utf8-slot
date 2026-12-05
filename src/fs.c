@@ -64,7 +64,59 @@ static void log_path(const char *tag, const char *p)
     Slot_Log("%s: slot=%d used=%d hex=%s", tag, has_slot_z(p), Slot_Used(), hex);
 }
 
-#define IN_PATH(var, wvar, stk) WCHAR stk[PBUF]; WCHAR *wvar = Fs_PathW(var, stk, PBUF)
+/* ---- long paths (> MAX_PATH) -----------------------------------------------------------------
+ * Peggy is not long-path aware (no manifest entry), so the ANSI file APIs fail for paths of 260+ characters.
+ * Every path that reaches one of our file hooks and is long (or holds slot characters) goes through the wide API
+ * as a normalized "\\?\" path instead.  Peggy's own fixed-size buffers still limit what it can *build* itself;
+ * this covers the paths that fit them (e.g. a 250 character folder plus a long file name) and the paths handed
+ * over by Explorer, the command line and the file dialogs. */
+#define LONG_MIN_CHARS 248
+
+static WCHAR *to_long_path(WCHAR *w, WCHAR *stk)       /* takes ownership of w; returns the path to use */
+{
+    DWORD n;
+    WCHAR *full;
+    if (lstrlenW(w) < LONG_MIN_CHARS) return w;
+    if (w[0] == L'\\' && w[1] == L'\\' && (w[2] == L'?' || w[2] == L'.')) return w;      /* already a device/extended path */
+    n = GetFullPathNameW(w, 0, NULL, NULL);
+    if (n == 0) return w;
+    full = (WCHAR *)HeapAlloc(GetProcessHeap(), 0, ((SIZE_T)n + 8) * sizeof(WCHAR));
+    if (!full) return w;
+    {
+        WCHAR *dst = full;
+        DWORD got;
+        const WCHAR *unc = NULL;
+        got = GetFullPathNameW(w, n, full + 8, NULL);          /* leave room for the prefix, move it after measuring */
+        if (got == 0 || got >= n) { HeapFree(GetProcessHeap(), 0, full); return w; }
+        if (full[8] == L'\\' && full[9] == L'\\') unc = full + 10;           /* \\server\share\...  ->  \\?\UNC\server\share\... */
+        if (unc) {
+            memmove(full + 8, unc, (lstrlenW(unc) + 1) * sizeof(WCHAR));
+            memcpy(dst, L"\\\\?\\UNC\\", 8 * sizeof(WCHAR));
+        } else {
+            memcpy(dst, L"\\\\?\\", 4 * sizeof(WCHAR));
+            memmove(full + 4, full + 8, (lstrlenW(full + 8) + 1) * sizeof(WCHAR));
+        }
+    }
+    if (w != stk) HeapFree(GetProcessHeap(), 0, w);
+    return full;
+}
+
+static WCHAR *in_path(const char *a, WCHAR *stk, int cap)
+{
+    WCHAR *w = Fs_PathW(a, stk, cap);
+    if (!w) {
+        int n;
+        if (!a || lstrlenA(a) < LONG_MIN_CHARS / 2) return NULL;         /* cheap test: a long path is long in bytes too */
+        n = MultiByteToWideChar(CP_ACP, 0, a, -1, NULL, 0);
+        if (n < LONG_MIN_CHARS) return NULL;
+        w = n <= cap ? stk : (WCHAR *)HeapAlloc(GetProcessHeap(), 0, (SIZE_T)n * sizeof(WCHAR));
+        if (!w) return NULL;
+        MultiByteToWideChar(CP_ACP, 0, a, -1, w, n);
+    }
+    return to_long_path(w, stk);
+}
+
+#define IN_PATH(var, wvar, stk) WCHAR stk[PBUF]; WCHAR *wvar = in_path(var, stk, PBUF)
 
 /* ---- kernel32: input-only wrappers --------------------------------------------------- */
 static HANDLE (WINAPI *o_CreateFileA)(LPCSTR, DWORD, DWORD, LPSECURITY_ATTRIBUTES, DWORD, DWORD, HANDLE);
@@ -265,7 +317,7 @@ static BOOL (WINAPI *o_MoveFileA)(LPCSTR, LPCSTR);
 static BOOL WINAPI f_MoveFileA(LPCSTR a, LPCSTR b)
 {
     WCHAR s1[PBUF], s2[PBUF];
-    WCHAR *w1 = Fs_PathW(a, s1, PBUF), *w2 = Fs_PathW(b, s2, PBUF);
+    WCHAR *w1 = in_path(a, s1, PBUF), *w2 = in_path(b, s2, PBUF);
     if (!w1 && !w2) return o_MoveFileA(a, b);
     WCHAR t1[PBUF], t2[PBUF];
     if (!w1) { MultiByteToWideChar(CP_ACP, 0, a, -1, t1, PBUF); w1 = t1; }
@@ -280,7 +332,7 @@ static BOOL (WINAPI *o_MoveFileExA)(LPCSTR, LPCSTR, DWORD);
 static BOOL WINAPI f_MoveFileExA(LPCSTR a, LPCSTR b, DWORD fl)
 {
     WCHAR s1[PBUF], s2[PBUF];
-    WCHAR *w1 = Fs_PathW(a, s1, PBUF), *w2 = Fs_PathW(b, s2, PBUF);
+    WCHAR *w1 = in_path(a, s1, PBUF), *w2 = in_path(b, s2, PBUF);
     if (!w1 && !w2) return o_MoveFileExA(a, b, fl);
     WCHAR t1[PBUF], t2[PBUF];
     if (!w1) { MultiByteToWideChar(CP_ACP, 0, a, -1, t1, PBUF); w1 = t1; }
@@ -295,7 +347,7 @@ static BOOL (WINAPI *o_CopyFileA)(LPCSTR, LPCSTR, BOOL);
 static BOOL WINAPI f_CopyFileA(LPCSTR a, LPCSTR b, BOOL fail)
 {
     WCHAR s1[PBUF], s2[PBUF];
-    WCHAR *w1 = Fs_PathW(a, s1, PBUF), *w2 = Fs_PathW(b, s2, PBUF);
+    WCHAR *w1 = in_path(a, s1, PBUF), *w2 = in_path(b, s2, PBUF);
     if (!w1 && !w2) return o_CopyFileA(a, b, fail);
     WCHAR t1[PBUF], t2[PBUF];
     if (!w1) { MultiByteToWideChar(CP_ACP, 0, a, -1, t1, PBUF); w1 = t1; }
@@ -327,7 +379,7 @@ static void fd_w2a(const WIN32_FIND_DATAW *w, WIN32_FIND_DATAA *a)
 static HANDLE WINAPI f_FindFirstFileA(LPCSTR p, LPWIN32_FIND_DATAA fd)
 {
     WCHAR s[PBUF], t[PBUF];
-    WCHAR *w = Fs_PathW(p, s, PBUF);
+    WCHAR *w = in_path(p, s, PBUF);
     if (!w) {
         if (!p || !MultiByteToWideChar(CP_ACP, 0, p, -1, t, PBUF)) return o_FindFirstFileA(p, fd);
         w = t;
@@ -496,7 +548,7 @@ static HINSTANCE (WINAPI *o_ShellExecuteA)(HWND, LPCSTR, LPCSTR, LPCSTR, LPCSTR,
 static HINSTANCE WINAPI f_ShellExecuteA(HWND hwnd, LPCSTR op, LPCSTR file, LPCSTR par, LPCSTR dir, INT show)
 {
     WCHAR sf[PBUF], sp[PBUF], sd[PBUF];
-    WCHAR *wf = Fs_PathW(file, sf, PBUF), *wp = Fs_PathW(par, sp, PBUF), *wd = Fs_PathW(dir, sd, PBUF);
+    WCHAR *wf = in_path(file, sf, PBUF), *wp = Fs_PathW(par, sp, PBUF), *wd = in_path(dir, sd, PBUF);
     if (!wf && !wp && !wd) return o_ShellExecuteA(hwnd, op, file, par, dir, show);
     WCHAR tf[PBUF], tp[PBUF], td[PBUF], to[64];
     if (!wf && file) { MultiByteToWideChar(CP_ACP, 0, file, -1, tf, PBUF); wf = tf; }
