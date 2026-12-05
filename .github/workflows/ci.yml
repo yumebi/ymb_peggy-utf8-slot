@@ -19,7 +19,7 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Fetch llvm-mingw (pinned, checksum verified)
         shell: pwsh
@@ -54,7 +54,7 @@ jobs:
           python -m pip install pefile
           python -m py_compile tools/patch_import.py
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: utf8slot-dll
           path: build/utf8slot.dll
@@ -63,7 +63,7 @@ jobs:
   pgrep:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Build the Rust pgrep (without the fuzzy-search table, which comes from the original program)
         shell: bash
@@ -78,7 +78,7 @@ jobs:
           # with slots (characters outside CP932 are not involved in these cases)
           SLOT_PERSIST=0 python tests/pgrep_compat/compat.py check --exe pgrep/target/release/pgrep.exe --skip fuzzy
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: pgrep-exe
           path: pgrep/target/release/pgrep.exe
