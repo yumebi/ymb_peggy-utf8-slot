@@ -5271,7 +5271,31 @@
 "exit": 0,
 "stderr": ""
 },
+"1318_edge_iji_dict_literal": {
+"exit": 0,
+"stderr": ""
+},
 "1318_edge_non_cp932_rx": {
+"exit": 0,
+"stderr": ""
+},
+"1319_edge_iji_dict_literal2": {
+"exit": 0,
+"stderr": ""
+},
+"1320_edge_iji_dict_regex": {
+"exit": 0,
+"stderr": ""
+},
+"1321_edge_iji_dict_with_table": {
+"exit": 0,
+"stderr": ""
+},
+"1322_edge_iji_dict_off": {
+"exit": 0,
+"stderr": ""
+},
+"1323_edge_iji_dict_missing": {
 "exit": 0,
 "stderr": ""
 }

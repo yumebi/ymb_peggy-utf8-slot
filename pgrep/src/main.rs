@@ -24,6 +24,8 @@ struct State {
     pattern: Option<Arc<regex::Pattern>>,
     opt_regex: bool,
     opt_flags: u32,
+    /// the argument of the last IJI command: the fuzzy-search dictionary file
+    iji: Vec<u8>,
     /// DAT_0040e4e8: set by every non-empty OPT (cleared again by '7'); false until then, which lets AUTO report UTF-7
     u7_disabled: bool,
     /// standard output (flushed whenever a file's results are complete), and the files still to search (in order)
@@ -258,7 +260,7 @@ fn run_script(script: &[u8], st: &mut State) -> i32 {
             }
             b"PTN" => {
                 if st.opt_regex {
-                    match regex::compile_regex(arg, st.opt_flags) {
+                    match regex::compile_regex(arg, st.opt_flags, &st.iji) {
                         Ok(p) => st.pattern = Some(Arc::new(p)),
                         Err(()) => {
                             st.flush();
@@ -269,10 +271,10 @@ fn run_script(script: &[u8], st: &mut State) -> i32 {
                         }
                     }
                 } else {
-                    st.pattern = Some(Arc::new(regex::compile_literal(arg, st.opt_flags)));
+                    st.pattern = Some(Arc::new(regex::compile_literal(arg, st.opt_flags, &st.iji)));
                 }
             }
-            b"IJI" => {}
+            b"IJI" => st.iji = arg.to_vec(),
             _ => {
                 st.flush();
                 st.put(&msg_cp932("エラー: 不明コマンド: "));
@@ -303,7 +305,7 @@ fn main() {
     } else {
         let _ = std::io::stdin().read_to_end(&mut script);
     }
-    let mut st = State { pattern: None, opt_regex: false, opt_flags: 0, u7_disabled: false, out: std::io::BufWriter::new(std::io::stdout()), jobs: Vec::new() };
+    let mut st = State { pattern: None, opt_regex: false, opt_flags: 0, iji: Vec::new(), u7_disabled: false, out: std::io::BufWriter::new(std::io::stdout()), jobs: Vec::new() };
     // deep patterns recurse: run on a thread with a large stack
     let child = std::thread::Builder::new().stack_size(search::STACK).spawn(move || {
         let code = run_script(&script, &mut st);

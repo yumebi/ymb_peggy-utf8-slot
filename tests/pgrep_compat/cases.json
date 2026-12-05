@@ -6590,7 +6590,37 @@
 "script": "OPT \r\nPTN plain\r\nU8 non_cp932_utf8.txt\r\nAUTO non_cp932_utf8.txt\r\n"
 },
 {
-"id": "1318_edge_non_cp932_rx",
+"id": "1318_edge_iji_dict_literal",
+"kind": "cp932",
+"script": "IJI dict.txt\r\nOPT F000000001\r\nPTN 高橋\r\nSJIS dict_text.txt\r\n"
+},
+{
+"id": "1319_edge_iji_dict_literal2",
+"kind": "cp932",
+"script": "IJI dict.txt\r\nOPT F000000001\r\nPTN 渡邉\r\nSJIS dict_text.txt\r\n"
+},
+{
+"id": "1320_edge_iji_dict_regex",
+"kind": "cp932",
+"script": "IJI dict.txt\r\nOPT RF000000001\r\nPTN 亜+\r\nSJIS dict_text.txt\r\n"
+},
+{
+"id": "1321_edge_iji_dict_with_table",
+"kind": "cp932",
+"script": "IJI dict.txt\r\nOPT F100000001\r\nPTN 壱\r\nSJIS dict_text.txt\r\n"
+},
+{
+"id": "1322_edge_iji_dict_off",
+"kind": "cp932",
+"script": "IJI dict.txt\r\nOPT F000000000\r\nPTN 高橋\r\nSJIS dict_text.txt\r\n"
+},
+{
+"id": "1323_edge_iji_dict_missing",
+"kind": "cp932",
+"script": "IJI nothing.txt\r\nOPT F000000001\r\nPTN 高橋\r\nSJIS dict_text.txt\r\n"
+},
+{
+"id": "1324_edge_non_cp932_rx",
 "kind": "slot",
 "script": "OPT R\r\nPTN \\?\r\nU8 non_cp932_utf8.txt\r\n"
 }

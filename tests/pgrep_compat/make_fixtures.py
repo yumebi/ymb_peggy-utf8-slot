@@ -45,6 +45,9 @@ def main():
     # one line per byte value (lead bytes pair with the CR of their line end, as they do in the original)
     put('allbytes.txt', b''.join(bytes([b]) + b'\r\n' for b in range(256) if b not in (0x0A, 0x0D)))
     put('non_cp932_utf8.txt', 'wave dash 〜 and emoji 😀 and 汉字 한글\r\nplain line\r\n'.encode('utf-8'))
+    # the user dictionary of the fuzzy search (IJI): one group of equivalent characters per line
+    put('dict.txt', '髙高\r\n  渡邉邊渡\r\n亜蛙娃\r\n壱壹 \r\n短 \r\n'.encode('cp932'))
+    put('dict_text.txt', '高橋 髙橋 渡辺 渡邉 渡邊 亜 蛙 娃 壱 壹 テスト\r\n'.encode('cp932'))
     put('mixed_case.txt', 'Alpha alpha ALPHA aLpHa\r\nBeta BETA beta\r\n'.encode('cp932'))
     put('sub/nested1.txt', 'nested file one hello\r\n'.encode('cp932'))
     put('sub/nested2.txt', 'nested file two HELLO\r\n'.encode('cp932'))

@@ -137,6 +137,12 @@ def main():
         ('very_long_line_head', 'OPT \r\nPTN abc\r\nSJIS very_long_line.txt\r\n'),
         ('very_long_line_rx', 'OPT R\r\nPTN NEEDLE.*xyz\r\nSJIS very_long_line.txt\r\n'),
         ('non_cp932', 'OPT \r\nPTN plain\r\nU8 non_cp932_utf8.txt\r\nAUTO non_cp932_utf8.txt\r\n'),
+        ('iji_dict_literal', 'IJI dict.txt\r\nOPT F000000001\r\nPTN 高橋\r\nSJIS dict_text.txt\r\n'),
+        ('iji_dict_literal2', 'IJI dict.txt\r\nOPT F000000001\r\nPTN 渡邉\r\nSJIS dict_text.txt\r\n'),
+        ('iji_dict_regex', 'IJI dict.txt\r\nOPT RF000000001\r\nPTN 亜+\r\nSJIS dict_text.txt\r\n'),
+        ('iji_dict_with_table', 'IJI dict.txt\r\nOPT F100000001\r\nPTN 壱\r\nSJIS dict_text.txt\r\n'),
+        ('iji_dict_off', 'IJI dict.txt\r\nOPT F000000000\r\nPTN 高橋\r\nSJIS dict_text.txt\r\n'),
+        ('iji_dict_missing', 'IJI nothing.txt\r\nOPT F000000001\r\nPTN 高橋\r\nSJIS dict_text.txt\r\n'),
         ('non_cp932_rx', 'OPT R\r\nPTN \\?\r\nU8 non_cp932_utf8.txt\r\n'),
     ]
     for name, scr in edge:

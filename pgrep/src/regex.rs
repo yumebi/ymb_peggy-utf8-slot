@@ -723,8 +723,8 @@ fn wrap_word(body: Node, flags: u32) -> Node {
 }
 
 /// Plain (non-regex) search text: every character is a literal.
-pub fn compile_literal(pat: &[u8], flags: u32) -> Pattern {
-    let fz = fuzzy::build(flags);
+pub fn compile_literal(pat: &[u8], flags: u32, iji: &[u8]) -> Pattern {
+    let fz = fuzzy::build(flags, iji);
     let mut p = Parser { s: pat, pos: 0, items: 0, depth: 0, atoms: 0, anchored: false, flags, term: 0, fz: fz.as_ref() };
     let mut seq = Vec::new();
     loop {
@@ -737,8 +737,8 @@ pub fn compile_literal(pat: &[u8], flags: u32) -> Pattern {
     Pattern::new(wrap_word(Node::Seq(seq), flags), flags & F_CASE != 0, false)
 }
 
-pub fn compile_regex(pat: &[u8], flags: u32) -> Result<Pattern, ()> {
-    let fz = fuzzy::build(flags);
+pub fn compile_regex(pat: &[u8], flags: u32, iji: &[u8]) -> Result<Pattern, ()> {
+    let fz = fuzzy::build(flags, iji);
     let mut p = Parser { s: pat, pos: 0, items: 0, depth: 0, atoms: 0, anchored: false, flags, term: 0, fz: fz.as_ref() };
     let body = p.parse_top()?;
     // the original keeps the "only try position 0" shortcut only while the program really starts with '^'

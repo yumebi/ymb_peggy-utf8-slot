@@ -12,6 +12,7 @@ path = "src/main.rs"
 
 [dependencies]
 memchr = "2"
+memmap2 = "0.9"
 windows-sys = { version = "0.59", features = ["Win32_Globalization", "Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_IO"] }
 
 [profile.release]

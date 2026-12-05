@@ -57,6 +57,42 @@ pub fn open_path(path: &[u8]) -> Option<Vec<u8>> {
     std::fs::read(std::ffi::OsString::from_wide(&w)).ok()
 }
 
+/// A file's bytes: read into memory, or (for big files) mapped, so a multi-gigabyte file does not have to fit in RAM.
+pub enum Data {
+    Mem(Vec<u8>),
+    Map(memmap2::Mmap),
+}
+
+impl std::ops::Deref for Data {
+    type Target = [u8];
+    fn deref(&self) -> &[u8] {
+        match self {
+            Data::Mem(v) => v,
+            Data::Map(m) => m,
+        }
+    }
+}
+
+/// Files at least this big are mapped instead of read.
+const MMAP_MIN: u64 = 128 << 20;
+
+pub fn open_data(path: &[u8]) -> Option<Data> {
+    use std::os::windows::ffi::OsStringExt;
+    let w = cp::cp932_to_wide(path);
+    let os = std::ffi::OsString::from_wide(&w);
+    let file = std::fs::File::open(&os).ok()?;
+    let len = file.metadata().ok()?.len();
+    if len >= MMAP_MIN {
+        // SAFETY: the file is only read; if another process truncates it during the search the read faults, as a
+        // streaming reader would simply stop early - big files that are being rewritten are not a supported case
+        if let Ok(m) = unsafe { memmap2::Mmap::map(&file) } {
+            return Some(Data::Map(m));
+        }
+    }
+    drop(file);
+    std::fs::read(&os).ok().map(Data::Mem)
+}
+
 pub fn missing_message(path: &[u8]) -> Vec<u8> {
     let mut v = cp::wide_to_cp932(&"ファイルが開けません: ".encode_utf16().collect::<Vec<u16>>()).0;
     v.extend_from_slice(path);
@@ -354,7 +390,7 @@ fn detection_view(data: &[u8]) -> std::borrow::Cow<'_, [u8]> {
 
 pub fn run_job(job: &Job) -> Vec<u8> {
     let mut out = Vec::new();
-    let Some(data) = open_path(&job.path) else {
+    let Some(data) = open_data(&job.path) else {
         return missing_message(&job.path);
     };
     let kind = match job.kind {
