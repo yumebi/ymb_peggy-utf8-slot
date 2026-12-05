@@ -39,6 +39,7 @@ Name: "japanese"; MessagesFile: "compiler:Languages\Japanese.isl"
 
 [Tasks]
 Name: "ctagsw"; Description: "Universal Ctags 用ラッパー(ctagsw)を、Peggy のフォルダーの ctagsw に入れる(Universal Ctags 本体は含まない)"; Flags: unchecked
+Name: "darktheme"; Description: "ダークテーマ(darkmodern.col)を Peggy のフォルダーに入れる(入れたあと、Peggy の「表示色」で選ぶ)"; Flags: unchecked
 
 [UninstallDelete]
 Type: dirifempty; Name: "{app}\ctagsw"
@@ -46,6 +47,7 @@ Type: dirifempty; Name: "{app}\ctagsw"
 [Files]
 Source: "..\dist\ctagsw.exe"; DestDir: "{app}\ctagsw"; Flags: ignoreversion; Tasks: ctagsw
 Source: "ctagsw_readme.txt"; DestDir: "{app}\ctagsw"; Flags: ignoreversion; Tasks: ctagsw
+Source: "..\themes\darkmodern.col"; DestDir: "{app}"; Flags: ignoreversion; Tasks: darktheme
 ; peggypro.exe は元の exe をバックアップしてから置き換える。アンインストール時は Code 側でバックアップから復元する。
 Source: "..\dist\peggypro.exe"; DestDir: "{app}"; Flags: ignoreversion uninsneveruninstall; BeforeInstall: BackupOriginalExe
 Source: "..\dist\utf8slot.dll"; DestDir: "{app}"; Flags: ignoreversion
